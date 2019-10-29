@@ -7,4 +7,5 @@ This is a working group to explore options for storing the variable resolution r
 Meeting minutes
 
 [2019-10-25](https://github.com/OpenNavigationSurface/refinements_experimentation/wiki/Meeting-Minutes-2019-10-25)
-2019-10-29
+
+[2019-10-29](https://github.com/OpenNavigationSurface/refinements_experimentation/wiki/Meeting-Minutes-2019-10-29)
