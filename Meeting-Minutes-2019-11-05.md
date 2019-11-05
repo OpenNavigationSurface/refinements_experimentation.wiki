@@ -1,6 +1,6 @@
 Attendees: Glen Rice, Giuseppe Masetti, Stuart MacGillivary, Jeff Adams
 
-Meeting Notes:
+# Meeting Notes:
 1. Discussion / overview of scripts added by Giuseppe to repository.  These scripts take existing BAGs with variable resolution refinements and restructures the refinements into tiled subgroups.  This updated structure is then easily visualized with [BAG Explorer](https://www.hydroffice.org/bag/main).
 
 2. This structure is appealing as the tiles are each more or less mini-BAGs with the additional information stored in the group attributes.
@@ -31,8 +31,10 @@ Meeting Notes:
 
 12. Giuseppe offered to create the script with CF conventions and update the other scripts to be as described above.
 
-Homework:
+# Homework:
 A. How much of an increase in size is okay?
+
 B. Investigate HDF5 compression and this tiled structure.
+
 C. Find resources to understand ways to save on HDF5 structure overhead.
 
