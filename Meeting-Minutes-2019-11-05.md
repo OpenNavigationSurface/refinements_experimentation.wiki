@@ -38,3 +38,5 @@ B. Investigate HDF5 compression and this tiled structure.
 
 C. Find resources to understand ways to save on HDF5 structure overhead.
 
+# Actions taken:
+- This [PR](https://github.com/OpenNavigationSurface/refinements_experimentation/pull/5) implements 11.a and 11.b.
