@@ -40,3 +40,4 @@ C. Find resources to understand ways to save on HDF5 structure overhead.
 
 # Actions taken:
 - This [PR](https://github.com/OpenNavigationSurface/refinements_experimentation/pull/5) implements 11.a and 11.b.
+- This [PR](https://github.com/OpenNavigationSurface/refinements_experimentation/pull/6) implements a variation of 11.c after Even Rouault (GDAL) feedback: the georeferenciation is available, but does not follow CF convention.
