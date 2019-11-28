@@ -16,3 +16,4 @@ B. Glen will begin building tables / plots / summaries with the various methods 
 
 C. We will begin to summarize our findings and different approaches in a Wiki for references by the larger ONS working group.
 
+D. We agree that new scripts or changes will be done through a pull request to follow Open Source best practices.
