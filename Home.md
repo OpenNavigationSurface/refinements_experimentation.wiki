@@ -11,3 +11,9 @@ Meeting minutes
 [2019-10-29](https://github.com/OpenNavigationSurface/refinements_experimentation/wiki/Meeting-Minutes-2019-10-29)
 
 [2019-11-05](https://github.com/OpenNavigationSurface/refinements_experimentation/wiki/Meeting-Minutes-2019-11-05)
+
+[2019-11-12](https://github.com/OpenNavigationSurface/refinements_experimentation/wiki/Meeting-Minutes-2019-11-12)
+
+[2019-11-19](https://github.com/OpenNavigationSurface/refinements_experimentation/wiki/Meeting-Minutes-2019-11-19)
+
+[2019-11-26](https://github.com/OpenNavigationSurface/refinements_experimentation/wiki/Meeting-Minutes-2019-11-26)
